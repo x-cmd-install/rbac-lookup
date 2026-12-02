@@ -14,11 +14,11 @@ x install rbac-lookup
 
 ## Code insight
 
-Total: **3,961** lines of code across **21** files in the top 5 languages.
+Total: **4,015** lines of code across **22** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 2,766 | 0 | 0 | 2 |
+| Json | 2,820 | 0 | 0 | 3 |
 | Go | 892 | 137 | 174 | 10 |
 | Yaml | 133 | 0 | 0 | 5 |
 | Svg | 103 | 3 | 0 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.10.3` (2025-08-01)
-- **Last commit**: 2026-11-06
+- **Last commit**: 2026-12-02
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 983 · **Forks**: 48 · **Open issues**: 35 · **Contributors**: 17
+- **Stars**: 983 · **Forks**: 48 · **Open issues**: 36 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 161 · **Open PRs**: 4 · **Closed issues**: 33 · **Open issues**: 2 · **Commits**: 259
+- **Releases**: 30 · **Merged PRs**: 161 · **Open PRs**: 6 · **Closed issues**: 33 · **Open issues**: 3 · **Commits**: 264
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 4 | 0 | 0 | 1 |
-| last60d | 2026-10-02 | 0 | 1 | 4 | 0 | 0 | 1 |
-| 90d | 2026-09-02 | 0 | 1 | 4 | 0 | 0 | 1 |
-| last180d | 2026-06-04 | 0 | 1 | 4 | 0 | 0 | 1 |
-| 360d | 2025-12-06 | 0 | 1 | 4 | 0 | 0 | 1 |
-| last720d | 2024-12-11 | 1 | 2 | 4 | 0 | 0 | 2 |
+| 30d | 2026-11-02 | 0 | 1 | 6 | 0 | 1 | 6 |
+| last60d | 2026-10-03 | 0 | 1 | 6 | 0 | 1 | 6 |
+| 90d | 2026-09-03 | 0 | 1 | 6 | 0 | 1 | 6 |
+| last180d | 2026-06-05 | 0 | 1 | 6 | 0 | 1 | 6 |
+| 360d | 2025-12-07 | 0 | 1 | 6 | 0 | 1 | 6 |
+| last720d | 2024-12-12 | 1 | 2 | 6 | 0 | 1 | 7 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rbac-lookup lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:42:22Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:13:24Z._
