@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 163 · **Open PRs**: 1 · **Closed issues**: 33 · **Open issues**: 3 · **Commits**: 266
+- **Releases**: 30 · **Merged PRs**: 163 · **Open PRs**: 0 · **Closed issues**: 33 · **Open issues**: 3 · **Commits**: 266
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 2 | 1 | 0 | 1 | 7 |
-| last60d | 2026-10-11 | 0 | 3 | 1 | 0 | 1 | 8 |
-| 90d | 2026-09-11 | 0 | 3 | 1 | 0 | 1 | 8 |
-| last180d | 2026-06-13 | 0 | 3 | 1 | 0 | 1 | 8 |
-| 360d | 2025-12-15 | 0 | 3 | 1 | 0 | 1 | 8 |
-| last720d | 2024-12-20 | 1 | 4 | 1 | 0 | 1 | 9 |
+| 30d | 2026-11-11 | 0 | 2 | 0 | 0 | 1 | 7 |
+| last60d | 2026-10-12 | 0 | 3 | 0 | 0 | 1 | 8 |
+| 90d | 2026-09-12 | 0 | 3 | 0 | 0 | 1 | 8 |
+| last180d | 2026-06-14 | 0 | 3 | 0 | 0 | 1 | 8 |
+| 360d | 2025-12-16 | 0 | 3 | 0 | 0 | 1 | 8 |
+| last720d | 2024-12-21 | 1 | 4 | 0 | 0 | 1 | 9 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rbac-lookup lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:08:17Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:36:01Z._
