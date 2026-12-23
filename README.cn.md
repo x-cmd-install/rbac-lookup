@@ -26,11 +26,11 @@ x install rbac-lookup
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.4 / 10**
+总评分: **5.7 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 5/19 approved changesets -- score normalized to 2
+- **Code-Review** (1/10) — Found 3/20 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,7 +43,7 @@ x install rbac-lookup
 ## 发布
 
 - **最新版本**: `v0.10.3` (2025-08-01)
-- **最近提交**: 2026-12-17
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install rbac-lookup
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 163 · **开放 PR**: 1 · **已关闭 issue**: 33 · **开放 issue**: 3 · **提交数**: 268
+- **发布数**: 30 · **已合并 PR**: 163 · **开放 PR**: 1 · **已关闭 issue**: 33 · **开放 issue**: 3 · **提交数**: 269
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 2 | 1 | 0 | 1 | 9 |
-| last60d | 2026-10-23 | 0 | 3 | 1 | 0 | 1 | 10 |
-| 90d | 2026-09-23 | 0 | 3 | 1 | 0 | 1 | 10 |
-| last180d | 2026-06-25 | 0 | 3 | 1 | 0 | 1 | 10 |
-| 360d | 2025-12-27 | 0 | 3 | 1 | 0 | 1 | 10 |
-| last720d | 2025-01-01 | 1 | 4 | 1 | 0 | 1 | 11 |
+| 30d | 2026-11-23 | 0 | 2 | 1 | 0 | 1 | 10 |
+| last60d | 2026-10-24 | 0 | 3 | 1 | 0 | 1 | 11 |
+| 90d | 2026-09-24 | 0 | 3 | 1 | 0 | 1 | 11 |
+| last180d | 2026-06-26 | 0 | 3 | 1 | 0 | 1 | 11 |
+| 360d | 2025-12-28 | 0 | 3 | 1 | 0 | 1 | 11 |
+| last720d | 2025-01-02 | 1 | 4 | 1 | 0 | 1 | 12 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ rbac-lookup 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:03:45Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:37:26Z._
