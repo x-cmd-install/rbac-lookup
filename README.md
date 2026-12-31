@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.10.3` (2025-08-01)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-30
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 986 · **Forks**: 47 · **Open issues**: 36 · **Contributors**: 17
+- **Stars**: 986 · **Forks**: 48 · **Open issues**: 36 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 163 · **Open PRs**: 1 · **Closed issues**: 33 · **Open issues**: 3 · **Commits**: 270
+- **Releases**: 30 · **Merged PRs**: 164 · **Open PRs**: 0 · **Closed issues**: 33 · **Open issues**: 3 · **Commits**: 271
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 2 | 1 | 0 | 1 | 4 |
-| last60d | 2026-10-31 | 0 | 3 | 1 | 0 | 1 | 12 |
-| 90d | 2026-10-01 | 0 | 3 | 1 | 0 | 1 | 12 |
-| last180d | 2026-07-03 | 0 | 3 | 1 | 0 | 1 | 12 |
-| 360d | 2026-01-04 | 0 | 3 | 1 | 0 | 1 | 12 |
-| last720d | 2025-01-09 | 1 | 4 | 1 | 0 | 1 | 13 |
+| 30d | 2026-12-01 | 0 | 3 | 0 | 0 | 1 | 5 |
+| last60d | 2026-11-01 | 0 | 4 | 0 | 0 | 1 | 13 |
+| 90d | 2026-10-02 | 0 | 4 | 0 | 0 | 1 | 13 |
+| last180d | 2026-07-04 | 0 | 4 | 0 | 0 | 1 | 13 |
+| 360d | 2026-01-05 | 0 | 4 | 0 | 0 | 1 | 13 |
+| last720d | 2025-01-10 | 1 | 5 | 0 | 0 | 1 | 14 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rbac-lookup lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:14:02Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:26Z._
